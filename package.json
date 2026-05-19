@@ -1,0 +1,12 @@
+{
+  "name": "library-management-system",
+  "version": "1.0.0",
+  "description": "Hệ thống quản lý mượn trả sách thư viện đại học",
+  "private": true,
+  "scripts": {
+    "start": "cd backend && node server.js",
+    "dev": "cd backend && npm run dev",
+    "setup": "cd backend && npm install && node db/setup.js",
+    "install-deps": "cd backend && npm install"
+  }
+}
